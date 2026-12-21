@@ -4,7 +4,7 @@ Explore how water levels recorded at hydrological stations in Crete relate to sa
 
 [Installation](docs/INSTALLATION.md) · [Dashboard and CLI](docs/USAGE.md) · [Data quality](docs/DATA_AND_QA.md) · [Architecture](docs/ARCHITECTURE.md) · [ML experiment](docs/MACHINE_LEARNING.md) · [Results](docs/RESULTS.md)
 
-![Sentinel-2 image with hydrological stations in Crete on the dashboard map](docs/images/sentinel2.png)
+![Sentinel-3 OLCI Oa08 radiance with hydrological stations in Crete on the dashboard map](docs/images/sentinel3-olci-oa08.png)
 
 *The local dashboard lets you choose a station and acquisition date, inspect a pixel and compare satellite features with ground measurements. The image above shows an example from the study.*
 
