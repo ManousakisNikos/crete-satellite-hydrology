@@ -1,0 +1,63 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Python and development environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated data and local research outputs
+/data/*
+!/data/reference/
+/data/reference/*
+!/data/reference/api_sources.csv
+!/data/reference/ground_units.csv
+!/data/reference/station_bboxes.csv
+!/data/reference/station_coordinates.csv
+!/data/reference/station_coordinates_processed.csv
+/outputs/
+/backups/
+/notebooks/
+/external/
+/Examine/
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.tif
+*.tiff
+*.nc
+*.parquet
+*.log
+
+# Superseded dashboard versions and environment inventory
+/dashboard_v1.py
+/dashboard_v2.py
+/dashboard_v3.py
+/dashboard_bbox_v4.py
+/requirements_audit.txt
+
+# Local secrets and build products
+.streamlit/secrets.toml
+*.p8
+*.crt
+*.egg-info/
+build/
+dist/
